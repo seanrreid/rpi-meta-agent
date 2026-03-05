@@ -1,0 +1,6 @@
+{
+  "model": "claude-sonnet-4-6",
+  "max_tokens": 8096,
+  "output_dir": ".",
+  "notes": "output_dir is where the generated [project-name]-agents/ folder will be created. Defaults to current directory."
+}
